@@ -1,0 +1,5 @@
+{
+  "name": "AI Chart Pro",
+  "description": "A premium, AI-powered web application that analyzes uploaded forex chart screenshots. It provides realistic trade signals, allows for interactive chat, saves chat histories, and supports user accounts.",
+  "requestFramePermissions": []
+}
